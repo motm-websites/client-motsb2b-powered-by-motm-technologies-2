@@ -34,6 +34,7 @@ function Router() {
           <Route path="/projects" component={ProjectsPage} />
           <Route path="/contact" component={ContactPage} />
           <Route path="/insights" component={InsightsPage} />
+          <Route path="/insights/b2b-lead-generation-company-in-india" component={B2bLeadGenerationCompanyInIndiaPage} />
           <Route path="/insights/:slug" component={InsightsPostPage} />
           <Route path="/b2b-lead-generation-company-in-india" component={B2bLeadGenerationCompanyInIndiaPage} />
           <Route component={NotFound} />

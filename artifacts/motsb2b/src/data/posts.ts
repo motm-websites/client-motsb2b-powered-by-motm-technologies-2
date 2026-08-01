@@ -3,6 +3,15 @@ import { images } from "@/data/images";
 
 export const posts = [
   {
+    slug: "b2b-lead-generation-company-in-india",
+    title: "B2B lead generation company in India",
+    excerpt: "MOTSB2B is India's search-first B2B lead generation company. We deliver qualified meetings, ABM, SDR outsourcing, and sales pipeline for manufacturing, engineering, and industrial B2B companies.…",
+    date: "2026-08-01",
+    category: "Landing",
+    readTime: "16 min read",
+    icon: Factory,
+  },
+  {
     slug: "b2b-lead-generation-manufacturing-companies-india",
     title: "B2B Lead Generation for Manufacturing Companies in India: A Structured Approach",
     excerpt: "Most manufacturing companies in India rely on referrals and trade shows for leads. Here's why that's a growth ceiling — and how to build a structured outbound engine that works.",
@@ -31,5 +40,5 @@ export const posts = [
     readTime: "8 min read",
     icon: Users,
     image: images.insightSDR
-  }
+  },
 ];
