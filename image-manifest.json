@@ -1,0 +1,200 @@
+[
+  {
+    "id": "hero-poster",
+    "prompt": "A wide-angle shot of a well-lit modern industrial sales operations room in India — a team of B2B sales professionals at workstations with dual monitors showing CRM dashboards and outreach metrics. Natural light from large windows, crisp professional environment. Clean composition, depth of field, photorealistic. No text, no logos, no watermarks.",
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "section": "hero",
+    "path": "public/images/hero-poster.png"
+  },
+  {
+    "id": "service-lead-generation",
+    "prompt": "Abstract representation of data flowing into a structured pipeline. Clean, geometric shapes with cyan and blue accents on a very light background. Cinematic lighting, polished glass textures, no text.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "service",
+    "path": "public/images/service-lead-generation.png"
+  },
+  {
+    "id": "service-abm",
+    "prompt": "Conceptual visual of target acquisition in business. A glowing bullseye or precision laser targeting a specific high-value corporate structure. Deep blue hues with sharp cyan focus points. Photorealistic, clean 3D render.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "service",
+    "path": "public/images/service-abm.png"
+  },
+  {
+    "id": "service-appointment-setting",
+    "prompt": "A pristine calendar or scheduling interface motif, floating in a clean architectural space. Soft shadows, professional lighting, representing successful business appointments. Minimalist corporate aesthetic.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "service",
+    "path": "public/images/service-appointment-setting.png"
+  },
+  {
+    "id": "service-demand-generation",
+    "prompt": "A sleek, upward trending chart constructed from glowing glass panels. Warm ambient light, symbolizing growth and demand in a B2B environment. Subtle industrial textures in the background.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "service",
+    "path": "public/images/service-demand-generation.png"
+  },
+  {
+    "id": "service-sdr-outsourcing",
+    "prompt": "A modern headset resting on a pristine white desk next to a sleek laptop and a cup of coffee. Professional sales development environment, shallow depth of field, bright natural lighting.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "service",
+    "path": "public/images/service-sdr-outsourcing.png"
+  },
+  {
+    "id": "service-sales-outsourcing",
+    "prompt": "Two professional business leaders shaking hands in a modern, glass-walled conference room overlooking an industrial park. High-end corporate imagery, trustworthy, sharp focus.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "service",
+    "path": "public/images/service-sales-outsourcing.png"
+  },
+  {
+    "id": "industry-engineering",
+    "prompt": "Precision engineering workshop in India. Modern CNC machines, clean environment, metallic components reflecting bright overhead lights. High-tech manufacturing aesthetic.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industry",
+    "path": "public/images/industry-engineering.png"
+  },
+  {
+    "id": "industry-automation",
+    "prompt": "Close-up of a robotic arm assembly line in a modern Indian automation manufacturing plant — clean machinery, precise mechanical movement, warm industrial lighting, shallow depth of field focusing on components. No text.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industry",
+    "path": "public/images/industry-automation.png"
+  },
+  {
+    "id": "industry-packaging",
+    "prompt": "A high-speed industrial packaging line moving perfectly aligned corrugated boxes. Motion blur on the conveyor belt, sharp focus on the machinery. Clean factory setting.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industry",
+    "path": "public/images/industry-packaging.png"
+  },
+  {
+    "id": "industry-electrical",
+    "prompt": "Large-scale electrical switchgear manufacturing facility. Copper busbars, industrial circuit breakers, clean assembly area. Technical, precise, well-lit.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industry",
+    "path": "public/images/industry-electrical.png"
+  },
+  {
+    "id": "industry-renewable-energy",
+    "prompt": "Solar panel arrays and wind turbines blending with industrial infrastructure. Clean energy theme, bright sunlight, modern engineering. Photorealistic landscape.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industry",
+    "path": "public/images/industry-renewable-energy.png"
+  },
+  {
+    "id": "industry-epc",
+    "prompt": "An impressive view of a large-scale industrial construction site at dusk. Cranes, structural steel, and architectural blueprints blending together. Engineering and procurement theme.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industry",
+    "path": "public/images/industry-epc.png"
+  },
+  {
+    "id": "industry-precision-manufacturing",
+    "prompt": "Macro shot of a highly polished, complex machined metal part resting on a blueprint. Sparks in the blurred background. Precision component manufacturing, flawless finish.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industry",
+    "path": "public/images/industry-precision-manufacturing.png"
+  },
+  {
+    "id": "industry-b2b-software",
+    "prompt": "A conceptual dashboard floating over a server rack or data center aisle. Neon blue and cyan lights, representing industrial software and digital transformation.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industry",
+    "path": "public/images/industry-b2b-software.png"
+  },
+  {
+    "id": "proof-epc-company",
+    "prompt": "A sleek corporate boardroom with a presentation showing upward trending pipeline charts. Focus on the chart on the screen with blurred executives in the foreground. Success motif.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "proof",
+    "path": "public/images/proof-epc-company.png"
+  },
+  {
+    "id": "proof-precision-mfg",
+    "prompt": "A macro view of a high-value metal component glowing slightly under inspection lights. Signifying premium quality and premium pricing in manufacturing.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "proof",
+    "path": "public/images/proof-precision-mfg.png"
+  },
+  {
+    "id": "proof-automation-company",
+    "prompt": "An executive looking at a digital tablet displaying account metrics in front of a robotic assembly cell. Integrating business strategy with automation technology.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "proof",
+    "path": "public/images/proof-automation-company.png"
+  },
+  {
+    "id": "insight-lead-generation",
+    "prompt": "A conceptual funnel made of glowing fiber optic cables on a light background. Abstract representation of B2B lead generation.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "insight",
+    "path": "public/images/insight-lead-generation.png"
+  },
+  {
+    "id": "insight-abm",
+    "prompt": "A glowing digital target overlaid on an image of a sprawling industrial complex. Symbolizing account-based marketing for industrial sectors.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "insight",
+    "path": "public/images/insight-abm.png"
+  },
+  {
+    "id": "insight-sdr",
+    "prompt": "A split screen or conceptual scale balancing an in-house team vs an outsourced team. Sleek corporate styling, light colors.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "insight",
+    "path": "public/images/insight-sdr.png"
+  },
+  {
+    "id": "og-image",
+    "prompt": "MOTSB2B branding background. A high-end corporate motif with a subtle cyan to blue gradient flowing over a dot-grid texture. Clean, professional, bold presence.",
+    "aspect": "1.91:1",
+    "width": 1200,
+    "height": 630,
+    "section": "meta",
+    "path": "public/images/og-image.png"
+  }
+]

@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "MOTSB2B"
+description = "MOTSB2B is India's search-first B2B pipeline generation property powered by MOTM Technologies. This commercial conversion site converts high-intent B2B searches into consultations, pipeline audits, and qualified meetings for manufacturing, engineering, automation, and industrial B2B companies."
+version = "1.0.0"
+id = "artifacts/motsb2b"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19388
+
+[services.development]
+run = "pnpm --filter @workspace/motsb2b run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/motsb2b", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/motsb2b/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19388"
+BASE_PATH = "/"
