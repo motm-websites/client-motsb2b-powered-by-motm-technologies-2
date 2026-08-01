@@ -1,6 +1,8 @@
 import { Helmet } from "react-helmet-async";
 import { Button } from "@/components/ui/button";
 import { useConsultation } from "@/components/ui/ConsultationModal";
+import { FallbackPanel } from "@/components/ui/FallbackPanel";
+import { images } from "@/data/images";
 import { Search, Target, Clock, BarChart3, Users, MapPin, CheckCircle2 } from "lucide-react";
 
 export default function ServicesPage() {
@@ -18,7 +20,8 @@ export default function ServicesPage() {
         "Multi-touch email and social campaigns",
         "A/B testing of messaging and value propositions"
       ],
-      for: "B2B companies needing consistent top-of-funnel volume and brand awareness within specific target markets."
+      for: "B2B companies needing consistent top-of-funnel volume and brand awareness within specific target markets.",
+      image: images.serviceLeadGen
     },
     {
       id: "abm",
@@ -31,7 +34,8 @@ export default function ServicesPage() {
         "Hyper-personalized 1:1 content creation",
         "Orchestrated multi-channel account engagement"
       ],
-      for: "Companies selling high-ticket solutions ($50k+) with complex, multi-stakeholder buying cycles."
+      for: "Companies selling high-ticket solutions ($50k+) with complex, multi-stakeholder buying cycles.",
+      image: images.serviceABM
     },
     {
       id: "appointment-setting",
@@ -44,7 +48,8 @@ export default function ServicesPage() {
         "Objection handling and requirement gathering",
         "Direct calendar integration for seamless handoffs"
       ],
-      for: "Organizations with closing capacity but insufficient time or resources for the daily grind of prospecting."
+      for: "Organizations with closing capacity but insufficient time or resources for the daily grind of prospecting.",
+      image: images.serviceAppointment
     },
     {
       id: "demand-generation",
@@ -57,7 +62,8 @@ export default function ServicesPage() {
         "Digital channel optimization",
         "Lead scoring and nurturing workflows"
       ],
-      for: "Companies looking to educate a market, establish category leadership, and drive inbound interest."
+      for: "Companies looking to educate a market, establish category leadership, and drive inbound interest.",
+      image: images.serviceDemandGen
     },
     {
       id: "sdr-outsourcing",
@@ -70,7 +76,8 @@ export default function ServicesPage() {
         "Call coaching and quality assurance",
         "Tech stack provision (CRM, dialers, data tools)"
       ],
-      for: "Founders and sales leaders who want scalable outbound capacity without the overhead of internal headcount."
+      for: "Founders and sales leaders who want scalable outbound capacity without the overhead of internal headcount.",
+      image: images.serviceSDR
     },
     {
       id: "sales-outsourcing",
@@ -83,7 +90,8 @@ export default function ServicesPage() {
         "Contract negotiation support",
         "Closed-won revenue accountability"
       ],
-      for: "Technical founders needing immediate commercial execution while they focus on product and operations."
+      for: "Technical founders needing immediate commercial execution while they focus on product and operations.",
+      image: images.serviceSalesOutsource
     }
   ];
 
@@ -142,10 +150,9 @@ export default function ServicesPage() {
                   Get Started with {service.name}
                 </Button>
               </div>
-              <div className="w-full md:w-1/2">
-                <div className="aspect-[4/3] bg-white rounded-2xl border border-slate-200 shadow-xl shadow-slate-200/50 p-8 flex items-center justify-center relative overflow-hidden">
-                  <div className="absolute inset-0 bg-[radial-gradient(rgba(37,99,235,0.05)_1px,transparent_0)] bg-[length:16px_16px]" />
-                  <service.icon className="w-32 h-32 text-blue-100 relative z-10" strokeWidth={1} />
+              <div className="w-full md:w-1/2 group">
+                <div className="aspect-[4/3] w-full relative rounded-2xl border border-slate-200 shadow-xl shadow-slate-200/50 overflow-hidden bg-slate-100">
+                  <FallbackPanel src={service.image} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
                 </div>
               </div>
             </div>
