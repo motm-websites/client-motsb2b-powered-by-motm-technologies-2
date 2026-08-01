@@ -1,4 +1,5 @@
 import { Factory, Target, Users } from "lucide-react";
+import { images } from "@/data/images";
 
 export const posts = [
   {
@@ -8,7 +9,8 @@ export const posts = [
     date: "2026-07-15",
     category: "Lead Generation",
     readTime: "7 min read",
-    icon: Factory
+    icon: Factory,
+    image: images.insightLeadGen
   },
   {
     slug: "account-based-marketing-industrial-b2b-india",
@@ -17,7 +19,8 @@ export const posts = [
     date: "2026-07-01",
     category: "Account-Based Marketing",
     readTime: "6 min read",
-    icon: Target
+    icon: Target,
+    image: images.insightABM
   },
   {
     slug: "sdr-outsourcing-vs-inhouse-b2b-india",
@@ -26,6 +29,7 @@ export const posts = [
     date: "2026-06-18",
     category: "Sales Strategy",
     readTime: "8 min read",
-    icon: Users
+    icon: Users,
+    image: images.insightSDR
   }
 ];

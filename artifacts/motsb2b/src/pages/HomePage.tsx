@@ -301,21 +301,26 @@ export default function HomePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {posts.slice(0, 3).map((post, i) => (
-              <Link key={i} href={`/insights/${post.slug}`} className="group bg-white rounded-2xl border border-slate-100 p-8 hover:shadow-lg transition-shadow flex flex-col">
-                <div className="flex items-center gap-3 mb-6">
-                  <span className="px-3 py-1 bg-blue-50 text-blue-700 text-xs font-bold uppercase tracking-wider rounded-md">
-                    {post.category}
-                  </span>
-                  <span className="text-slate-400 text-xs font-mono">{post.readTime}</span>
+              <Link key={i} href={`/insights/${post.slug}`} className="group bg-white rounded-2xl border border-slate-100 overflow-hidden hover:shadow-lg transition-shadow flex flex-col">
+                <div className="h-48 w-full relative overflow-hidden bg-slate-100">
+                  <FallbackPanel src={post.image} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
                 </div>
-                <h3 className="text-xl font-display font-bold text-slate-900 mb-4 group-hover:text-blue-600 transition-colors">
-                  {post.title}
-                </h3>
-                <p className="text-slate-600 font-sans text-sm mb-6 flex-grow line-clamp-3">
-                  {post.excerpt}
-                </p>
-                <div className="mt-auto font-subheading font-bold text-slate-900 text-sm flex items-center gap-1">
-                  Read Article →
+                <div className="p-8 flex-grow flex flex-col">
+                  <div className="flex items-center gap-3 mb-6">
+                    <span className="px-3 py-1 bg-blue-50 text-blue-700 text-xs font-bold uppercase tracking-wider rounded-md">
+                      {post.category}
+                    </span>
+                    <span className="text-slate-400 text-xs font-mono">{post.readTime}</span>
+                  </div>
+                  <h3 className="text-xl font-display font-bold text-slate-900 mb-4 group-hover:text-blue-600 transition-colors">
+                    {post.title}
+                  </h3>
+                  <p className="text-slate-600 font-sans text-sm mb-6 flex-grow line-clamp-3">
+                    {post.excerpt}
+                  </p>
+                  <div className="mt-auto font-subheading font-bold text-slate-900 text-sm flex items-center gap-1">
+                    Read Article →
+                  </div>
                 </div>
               </Link>
             ))}

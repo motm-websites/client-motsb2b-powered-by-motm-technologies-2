@@ -3,6 +3,7 @@ import { posts } from "@/data/posts";
 import { Link, useRoute } from "wouter";
 import { ArrowLeft } from "lucide-react";
 import NotFound from "@/pages/not-found";
+import { FallbackPanel } from "@/components/ui/FallbackPanel";
 
 export default function InsightsPostPage() {
   const [match, params] = useRoute("/insights/:slug");
@@ -204,6 +205,15 @@ export default function InsightsPostPage() {
           <h1 className="text-4xl md:text-5xl font-display font-black text-slate-900 leading-tight">
             {post.title}
           </h1>
+        </div>
+      </section>
+
+      {/* Post Hero Image */}
+      <section className="bg-white pt-12">
+        <div className="max-w-[800px] mx-auto px-6">
+          <div className="aspect-[16/9] w-full relative overflow-hidden rounded-2xl border border-slate-200 shadow-lg shadow-slate-200/50">
+            <FallbackPanel src={post.image} className="w-full h-full object-cover" />
+          </div>
         </div>
       </section>
 
